@@ -267,8 +267,6 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <div class="loupe gl" id="loupe" aria-hidden="true"><b id="ltx">Move over the film</b></div></header>
 
 <main>
-<section class="grow" id="grow"><div class="gp"><video id="gv" src="v/shortfilm.mp4" poster="p/shortfilm.jpg" muted loop playsinline preload="metadata" aria-label="Excerpt from the short film The End"></video><div class="gt"><h2>The End. A short film.</h2><button class="btn gl" id="gb">Watch an excerpt</button></div></div></section>
-
 <section class="lit"><p class="w" id="lit">I started editing in 2022. Today I design motion full time and take freelance projects alongside it. Because I also film, your footage arrives made for the cut. Direction, camera, grade, sound, captions and motion graphics. All from one person.</p></section>
 
 <section class="hl" id="highlights"><div class="w"><h2>Get the highlights.</h2></div>
@@ -294,7 +292,7 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <section class="st" id="profile"><div class="w"><h2>I shoot it. Then I cut it.</h2>
 <div class="bento"><div class="t ph1"><img src="me/office.jpg" alt="Saswata Chakraborty in a navy blazer" width="900" height="900" loading="lazy"></div>
 <div class="t who"><h3>Saswata Chakraborty</h3><p>Creative Motion Designer at Wavelength Communications. Kolkata, West Bengal, India.</p><div class="btns"><a class="btn s" href="https://wa.me/919330308559">WhatsApp</a><a class="btn o" href="https://www.linkedin.com/in/saswata-chakraborty-107853341" target="_blank" rel="me noopener">LinkedIn</a><a class="btn o" href="saswata.vcf" download>Save contact</a></div></div>
-<div class="t num"><b>2022</b><p>The year I started editing.</p></div><div class="t num red"><b>37</b><p>edits to watch on this page, in 6 sectors.</p></div>
+<div class="t num"><b>2022</b><p>The year I started editing.</p></div><div class="t num red"><b>36</b><p>edits to watch on this page, in 6 sectors.</p></div>
 <figure class="t ph2"><img src="me/desk.jpg" alt="Saswata editing at a two-monitor desk" width="1200" height="800" loading="lazy"><figcaption>At my desk, mid-edit</figcaption></figure>
 <div class="t edu"><h3>Trained in animation</h3><p>BFA in Animation at Amity University Kolkata, covering 2D animation, 3D modelling, film and design.</p></div></div>
 <h2 class="xh">Where I've worked.</h2>
@@ -372,7 +370,6 @@ const S=[
  ['tech1','Tech Fest','Campus festival interview and crowd coverage',75]]],
 ['film','Film and motion','Film, podcast and motion','Widescreen storytelling, podcast openers and full motion-graphics builds.',[
  ['monstera','Monstera, Basic 2027','Calendar launch reel driven by motion type',39],
- ['shortfilm','The End','Excerpt from an eleven-minute short film',45,1],
  ['podtrailer','Podcast trailer','Three voices, one minute, a running countdown',66,1],
  ['intro','Business podcast intro','Cold open with type and images behind the host',73,1]]]];
 const LOGOS=[['fuel', 'Fuel', ''], ['shri-sam', 'Shri &amp; Sam', ''], ['delta-home', 'Delta Home', ''], ['krispino', 'Krispino', ''], ['vanyam', 'Vanyam', ''], ['yoso', 'YOSO', ''], ['qjvvn', 'QJVVN Herbaceuticals', ''], ['havelock', 'Havelock Island Beach Resort', '#17405c'], ['wiselife', 'Wiselife', ''], ['personalify', 'Personalify', ''], ['scaler', 'Scaler School of Technology', ''], ['california-almonds', 'California Almonds', '#f8f3eb'], ['gsoc', 'Google Summer of Code', ''], ['savvy-hrms', 'Savvy HRMS', ''], ['zocivoci', 'Zocivoci', '#eeeeee'], ['enterslice', 'Enterslice', '#0d1830'], ['nveda', 'Nveda', ''], ['flaviour', 'Flaviour', '#f6f1e6'], ['ethelite', 'EthElite', '#17122b'], ['blue-tea', 'Blue Tea', ''], ['eternix', 'Eternix', '#12262c'], ['cut-my-loan', 'Cut My Loan', ''], ['admission-junction', 'Admission Junction', '#1e2447'], ['medstown', 'Medstown', '#024c4d'], ['bryan-candy', 'Bryan &amp; Candy', '#2b2b2d'], ['vujis', 'Vujis', '#000000']];
@@ -598,12 +595,6 @@ let lt=performance.now();requestAnimationFrame(function f(T){const dt=Math.max(1
 {const f=$('msg'),say=()=>{const d=new FormData(f),n=d.get('n').trim(),t=d.get('t').trim();return`Hi Saswata${n?`, I'm ${n}`:''}. I need: ${d.get('k')}.${t?`\n\n${t}`:''}`};
  f.onsubmit=e=>{e.preventDefault();open('https://wa.me/919330308559?text='+encodeURIComponent(say()),'_blank','noopener')};
  $('bym').onclick=()=>{location.href='mailto:saswataofficials@gmail.com?subject='+encodeURIComponent('Project: '+new FormData(f).get('k'))+'&body='+encodeURIComponent(say())}}
-
-/* ---------- a film that grows to fill the screen ---------- */
-{const box=$('grow'),pin=Q('.gp'),v=$('gv');seen.observe(box);$('gb').onclick=()=>play(...byKey.shortfilm);let was=null;
- ticks.push(()=>{const run=!!onScreen.get(box)&&!document.hidden&&!dlg.open&&!still;if(run!==was){was=run;run?v.play().catch(()=>{}):v.pause()}if(!onScreen.get(box)||still)return;
-  const r=box.getBoundingClientRect(),p=cl((innerHeight*.55-r.top)/(innerHeight*.95),0,1),e=1-(1-p)**2;
-  pin.style.setProperty('--i',(1-e).toFixed(4));pin.style.setProperty('--o',cl((p-.72)/.28,0,1).toFixed(3))})}
 
 /* ---------- a statement that lights up word by word ---------- */
 {const el=$('lit');seen.observe(el);if(!still){const t=el.textContent;el.setAttribute('aria-label',t);el.innerHTML=t.split(' ').map(w=>`<span aria-hidden="true">${w}</span>`).join(' ');const W=QA('span',el);let last=-1;

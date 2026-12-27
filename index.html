@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Saswata Chakraborty, motion designer and video editor</title>
-<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#000000">
-<meta property="og:type" content="website"><meta property="og:title" content="Saswata Chakraborty, motion designer and video editor"><meta property="og:description" content="Every kind of edit, since 2022. Watch the work and message me directly."><link rel="canonical" href="https://saswatacreatives.com/"><meta property="og:url" content="https://saswatacreatives.com/"><meta property="og:image" content="https://saswatacreatives.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png?v=2"><link rel="apple-touch-icon" href="touch.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#000000">
+<meta property="og:type" content="website"><meta property="og:title" content="Saswata Chakraborty, motion designer and video editor"><meta property="og:description" content="Every kind of edit, since 2022. Watch the work and message me directly."><link rel="canonical" href="https://saswatacreatives.com/"><meta property="og:url" content="https://saswatacreatives.com/"><meta property="og:image" content="https://saswatacreatives.com/share.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Saswata Chakraborty, motion designer, video editor and cinematographer in Kolkata. AI ads, UGC, fashion, tech, education and film edits since 2022.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
@@ -256,9 +256,60 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 .lg li{padding:2.1%}
 @media(max-width:1180px){.lg li{padding:3.2%}}
 @media(max-width:900px){.lg li{padding:4.2%}}
+
+/* 27 Dec: credits note, contact without the photo */
+.cred{grid-column:span 7;display:flex;flex-direction:column;justify-content:flex-end;background:var(--red);color:#fff}.cred h3{font-size:clamp(30px,3.4vw,50px);letter-spacing:-.035em;line-height:1.05;text-wrap:balance}.cred p{color:#fff;font-size:clamp(17px,1.35vw,20px);max-width:36em}
+.bento .cred,.bento .edu{grid-row:auto;min-height:380px}.num.red{background:#f5f5f7;color:#1d1d1f}.num.red p{color:#56565c}
+.wh .cn{font-size:15px;margin-top:14px;color:#b9b9bf}.cn a{color:#fff;text-underline-offset:4px}
+.fh{grid-template-columns:minmax(0,1fr)}.fh>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(40px,6vw,100px);align-items:start}.fh h2{margin-bottom:0}
+@media(max-width:900px){.fh>div{grid-template-columns:minmax(0,1fr);gap:36px}.bento .cred,.bento .edu{min-height:300px}}
+
+/* 27 Dec: a timeline that looks and works like the one in an editing program */
+.tracks.tl{--hw:148px;padding:0;border-radius:14px;overflow:clip;background:#1b1b1e;box-shadow:0 0 0 1px #37373c,0 40px 80px -30px #000;color:#d6d6db}
+.tl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.th{display:flex;align-items:center;gap:14px;height:46px;padding:0 6px 0 16px;background:#252529;border-bottom:1px solid #0c0c0e}.th b{font-size:14px;font-weight:600;color:#f0f0f3;flex:1}
+.tm{color:#62b0ff;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:.01em}.tp{width:44px;height:44px;display:grid;place-items:center;border-radius:8px;color:#f0f0f3}.tp:hover{background:#38383e}.tp svg{width:20px;height:20px;stroke-width:2.4}
+.rl{display:grid;grid-template-columns:var(--hw) minmax(0,1fr);height:32px;background:#202024;border-bottom:1px solid #0c0c0e;cursor:ew-resize;touch-action:none;user-select:none}.rh{display:flex;align-items:center;padding-left:16px;font-size:13px;color:#9c9ca5;border-right:1px solid #0c0c0e}
+.rt{position:relative;background:linear-gradient(90deg,#6c6c75 1px,transparent 1px) 0 100%/calc(100%/4.6) 11px repeat-x,linear-gradient(90deg,#4a4a52 1px,transparent 1px) 0 100%/calc(100%/46) 5px repeat-x}.rt em{position:absolute;top:4px;padding-left:5px;font-style:normal;font-size:12px;color:#a6a6af;font-variant-numeric:tabular-nums}
+.tl .tr{grid-template-columns:var(--hw) minmax(0,1fr);gap:0;padding:0;min-height:0;height:44px;border-radius:0;font-size:14px;font-weight:500;border-bottom:1px solid #0c0c0e}.tl .tr:hover{background:none}.tl .tr:hover .hd{background:#313137}
+.tl .tr>span:first-child{gap:9px;height:100%;padding:0 12px 0 0;background:#252529;border-right:1px solid #0c0c0e;color:#e4e4e8}.tl .tr>span:first-child:before{width:5px;height:100%;border-radius:0;box-shadow:none;background:var(--c)}
+.hd small{font-size:12px;color:#9c9ca5;width:18px}.hd svg{margin-left:auto;color:#d6d6db}
+.tl .lane{height:100%;background:#161618}.tl .lane u{top:3px;bottom:3px;border-radius:4px;overflow:hidden;text-decoration:none;background:linear-gradient(rgb(255 255 255/.16),transparent 45%),var(--c);box-shadow:inset 0 0 0 1px rgb(0 0 0/.28),inset 0 1px rgb(255 255 255/.3)}
+.lane u b{position:absolute;left:7px;top:3px;right:4px;font-size:12px;line-height:15px;font-weight:600;color:#0d0d10;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lane s{position:absolute;bottom:5px;left:8px;width:7px;height:7px;rotate:45deg;background:#0d0d10}.lane s+s{left:24px}
+.t0 .lane u,.t2 .lane u{background:linear-gradient(var(--c) 0 17px,transparent 17px),url(tl1.jpg) 0 100%/100% calc(100% - 17px) no-repeat}.t2 .lane u{background:linear-gradient(var(--c) 0 17px,transparent 17px),url(tl2.jpg) 0 100%/100% calc(100% - 17px) no-repeat}
+.wv{position:absolute;inset:0;width:100%!important;height:100%!important;stroke:#0b3a29!important;stroke-width:1.7!important}.t5 .lane u b{background:var(--c);right:auto;padding-right:6px;border-radius:0 0 4px}
+.tl .tr[aria-pressed=false] .hd{color:#8a8a93}.tl .tr[aria-pressed=false] .hd svg{opacity:.35}.tl .tr[aria-pressed=false] u{opacity:.2;filter:saturate(.2)}.tl .tr[aria-pressed=false]>span:first-child:before{background:#4a4a52}
+.tl .ph0{left:var(--hw);right:0;top:32px}.tl .ph0 i{top:-13px;bottom:0;width:1.5px;background:#4ea6ff;box-shadow:none}.tl .ph0 i:before{top:-3px;left:-6px;width:13px;height:14px;clip-path:polygon(0 0,100% 0,100% 55%,50% 100%,0 55%)}
+.tl .spread{padding:0 16px;height:46px;font-size:13px;font-weight:500;color:#b9b9c1;background:#252529}.tl input[type=range]::-webkit-slider-runnable-track{height:3px;background:#55555e}.tl input[type=range]::-webkit-slider-thumb{width:16px;height:16px;margin-top:-6.5px;border-radius:50%}.tl input[type=range]::-moz-range-track{height:3px;background:#55555e}.tl input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%}
+@media(min-width:1181px){.pin .w{grid-template-columns:minmax(0,1fr) minmax(0,640px)}}
+@media(max-width:900px){.tracks.tl{--hw:112px}.tl .tr{height:38px}.tl .tr>span:first-child{gap:7px;padding-right:8px;font-size:13px}.hd small{display:none}.th{height:44px}.rl{height:28px}.tl .ph0{top:28px}.tl .spread{height:38px}.t0 .lane u b,.lane u b{font-size:11px}}
+
+/* assistant */
+.as{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:35;display:grid;justify-items:end;gap:14px;color:#1d1d1f}.as [hidden]{display:none!important}
+.as svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ab{display:flex;align-items:center;gap:10px;height:54px;padding:0 22px 0 18px;border-radius:27px;background:var(--red);color:#fff;font-size:16px;font-weight:600;box-shadow:0 12px 30px -8px rgb(0 0 0/.5)}.ab:hover{background:#e33552}
+.ask{position:relative;background:#fff;border-radius:22px;box-shadow:0 16px 44px -10px rgb(0 0 0/.45);animation:asin .45s var(--out)}.ay{display:block;text-align:left;padding:18px 58px 18px 20px;font-size:17px;font-weight:600;color:#1d1d1f}.ay small{display:block;font-size:15px;font-weight:400;color:#56565c;margin-top:3px;max-width:15em;line-height:1.35}.ask .ax{position:absolute;top:6px;right:6px}
+.ax{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:#56565c}.ax:hover{background:#ececf0}.ax svg{width:18px;height:18px}
+@keyframes asin{from{opacity:0;transform:translateY(16px) scale(.96)}}
+.aw{color-scheme:light;width:390px;max-width:calc(100vw - 24px);height:min(600px,calc(100svh - 160px));display:flex;flex-direction:column;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px -16px rgb(0 0 0/.55);animation:asin .4s var(--out)}
+.aw header{display:flex;align-items:center;gap:12px;padding:16px 12px 14px 18px;border-bottom:1px solid #e6e6ea}.aw header div{flex:1}.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff}.aw h3{font-size:18px;line-height:1.2;letter-spacing:-.01em}.aw header p{font-size:14px;color:#56565c;margin:2px 0 0}
+.al{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}.am{background:#f0f0f3;border-radius:20px 20px 20px 6px;padding:11px 15px;font-size:16px;line-height:1.4;max-width:88%;overflow-wrap:anywhere}.am.me{align-self:flex-end;background:#1d1d1f;color:#fff;border-radius:20px 20px 6px}
+.ar{display:flex;flex-wrap:wrap;gap:8px}.ar>*,.av2 button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;font-size:15px;font-weight:600;color:var(--red);box-shadow:inset 0 0 0 1.5px var(--red);text-decoration:none;background:none}.ar>*:hover{background:#fbeef0}
+.av2{display:grid;gap:12px;width:100%;padding:16px;border-radius:20px;background:#f0f0f3;font-size:15px}.av2 label{display:grid;gap:6px;font-weight:600}.av2 input{height:46px;border-radius:12px;border:1px solid #8a8a92;background:#fff;color:#1d1d1f;padding:0 12px;font:inherit;font-weight:400;color-scheme:light;min-width:0;width:100%}.av2 button{justify-content:center;background:var(--red);color:#fff;box-shadow:none}
+.ac{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:0 14px;border-radius:24px;background:#1d1d1f;color:#fff;font-size:15px;font-weight:600}.ac:hover{background:#35353a}
+.af{display:flex;gap:8px;padding:12px 14px 14px}.af input{flex:1;min-width:0;height:48px;border-radius:24px;border:1px solid #8a8a92;background:#fff;color:#1d1d1f;padding:0 18px;font:inherit;font-size:16px}.af input::placeholder{color:#6a6a72}.af button{width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+.as :focus-visible{outline:3px solid #1a6fe0;outline-offset:2px}.ct .vc{margin-top:0}
+@media(max-width:620px){.as{right:12px;bottom:12px}.ab{padding:0;width:54px;justify-content:center}.ab span{display:none}.aw{height:min(600px,calc(100svh - 150px))}}
+@media(prefers-reduced-motion:reduce){.ask,.aw{animation:none}}
+
+/* logo in the top bar */
+.nav .me{display:inline-flex;align-items:center;gap:10px}.nav .me img{display:block;width:34px;height:34px}.nav .me i{font-style:normal;color:var(--hot);margin-left:-10px}
+@media(max-width:620px){.nav .me{gap:7px}.nav .me i{margin-left:-7px}.nav .me img{width:30px;height:30px}.nl a{padding:0 6px}}
+@media(max-width:400px){.nav .me{font-size:0;gap:0}.nav .me i{display:none}}
 </style></head><body>
 <svg id="lenses" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
-<nav class="nav" aria-label="Main"><div class="nw"><a class="me" href="#top">Saswata</a><div class="nl"><a href="#work">Work</a><a href="#profile">Profile</a><a class="x" href="#clients">Clients</a><a class="x" href="#software">Software</a><a href="#contact">Contact</a></div><a class="btn s sm" href="https://wa.me/919330308559">WhatsApp</a></div></nav>
+<nav class="nav" aria-label="Main"><div class="nw"><a class="me" href="#top"><img src="logo.png" alt="" width="34" height="34">Saswata<i>.</i></a><div class="nl"><a href="#work">Work</a><a href="#profile">Profile</a><a class="x" href="#clients">Clients</a><a class="x" href="#software">Software</a><a href="#contact">Contact</a></div><a class="btn s sm" href="https://wa.me/919330308559">WhatsApp</a></div></nav>
 
 <header class="hero" id="top"><canvas id="ribbon" aria-label="A moving ribbon of twelve edits. Select one to play it."></canvas><div class="fb" id="fb" aria-hidden="true"></div>
 <div class="w"><p class="nm">Saswata Chakraborty</p><h1>Every kind of edit. <span>Since 2022.</span></h1>
@@ -267,7 +318,7 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <div class="loupe gl" id="loupe" aria-hidden="true"><b id="ltx">Move over the film</b></div></header>
 
 <main>
-<section class="lit"><p class="w" id="lit">I started editing in 2022. Today I design motion full time and take freelance projects alongside it. Because I also film, your footage arrives made for the cut. Direction, camera, grade, sound, captions and motion graphics. All from one person.</p></section>
+<section class="lit"><p class="w" id="lit">I started editing in 2022. Today I design motion full time and take freelance projects alongside it. I edit, and on some projects I film too. Always in collaboration with my clients and the companies I work with.</p></section>
 
 <section class="hl" id="highlights"><div class="w"><h2>Get the highlights.</h2></div>
 <div class="hs2" id="hs" tabindex="0" role="group" aria-label="Highlighted edits"></div>
@@ -276,10 +327,10 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <section class="apart" id="apart"><div class="pin"><canvas id="layers" aria-label="One ad shown as six separate layers in space"></canvas><video src="v/averra2.mp4" poster="p/averra2.jpg" muted loop playsinline controls preload="none"></video>
 <div class="w"><div class="side"><h2>Take a closer look.</h2>
 <p class="lead">One of my edits, pulled apart. This is the opening of my Averra ad, running live in six layers. Scroll to open it, drag to turn it, or switch a track off.</p>
-<div class="tracks gl"><div class="lanes" id="lanes"></div><label class="spread" for="spread">Spread<input type="range" id="spread" min="0" max="100" value="70"></label></div></div></div></div></section>
+<div class="tracks tl"><div class="th"><b>Averra_Opening</b><span class="tm" id="tc">00:00:00:00</span><button class="tp" id="tp" aria-label="Pause the timeline"></button></div><div class="lanes" id="lanes"></div><label class="spread" for="spread">Layer spread<input type="range" id="spread" min="0" max="100" value="70"></label></div></div></div></div></section>
 
 <section class="work" id="work"><canvas id="amb" aria-hidden="true"></canvas>
-<div class="w wh"><h2>Every sector. Every style.</h2><p id="sd"></p></div>
+<div class="w wh"><h2>Every sector. Every style.</h2><p id="sd"></p><p class="cn">I edited these videos and filmed some of them, in collaboration with clients and companies. <a href="#credits">About credits</a></p></div>
 <div class="dockw"><div class="dock gl" id="dock" role="tablist" aria-label="Choose a sector"><span class="blob" id="blob"></span></div></div>
 <div class="deck" id="deck" role="tabpanel" aria-label="Edits in this sector"></div>
 <div class="w now"><button class="rd gl" id="pv" aria-label="Previous edit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="info gl"><div aria-live="polite"><h3 id="ct"></h3><small id="cd"></small></div><button class="rd s" id="pl" aria-label="Play this edit with sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></button></div><button class="rd gl" id="nx" aria-label="Next edit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -289,11 +340,11 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <div class="figs" id="figs"><img class="on" src="me/hoodie.webp" alt="Saswata Chakraborty" ><img class="" src="me/blazer.webp" alt="Saswata Chakraborty" loading=lazy><img class="" src="me/denim.webp" alt="Saswata Chakraborty" loading=lazy><img class="" src="me/blue.webp" alt="Saswata Chakraborty" loading=lazy></div>
 <div class="say"><div class="looks" id="looks" role="tablist" aria-label="What I do"><button role="tab" id="k-hoodie" aria-controls="lookp" aria-selected="true" data-i="0">Motion designer</button><button role="tab" id="k-blazer" aria-controls="lookp" aria-selected="false" data-i="1">Cinematographer</button><button role="tab" id="k-denim" aria-controls="lookp" aria-selected="false" data-i="2">Video editor</button><button role="tab" id="k-blue" aria-controls="lookp" aria-selected="false" data-i="3">Freelancer</button></div><div class="txt" id="lookp" role="tabpanel" aria-live="polite"><div class="on"><p class="big">Titles, captions, cut-outs and graphics that move with the voice.</p><p>My day job, at Wavelength Communications in Kolkata.</p></div><div class=""><p class="big">I plan the shot, light it and film it with the edit already in mind.</p><p>Direction, camera and grade.</p></div><div class=""><p class="big">I find the story in the footage, then cut it to hold attention.</p><p>Reels, ads, podcasts, fashion and films.</p></div><div class=""><p class="big">One person from the first idea to the final export.</p><p>For brands and creators in India, the UAE and Australia.</p></div></div></div></div></section>
 
-<section class="st" id="profile"><div class="w"><h2>I shoot it. Then I cut it.</h2>
+<section class="st" id="profile"><div class="w"><h2>I edit. Sometimes I film too.</h2>
 <div class="bento"><div class="t ph1"><img src="me/office.jpg" alt="Saswata Chakraborty in a navy blazer" width="900" height="900" loading="lazy"></div>
 <div class="t who"><h3>Saswata Chakraborty</h3><p>Creative Motion Designer at Wavelength Communications. Kolkata, West Bengal, India.</p><div class="btns"><a class="btn s" href="https://wa.me/919330308559">WhatsApp</a><a class="btn o" href="https://www.linkedin.com/in/saswata-chakraborty-107853341" target="_blank" rel="me noopener">LinkedIn</a><a class="btn o" href="saswata.vcf" download>Save contact</a></div></div>
 <div class="t num"><b>2022</b><p>The year I started editing.</p></div><div class="t num red"><b>36</b><p>edits to watch on this page, in 6 sectors.</p></div>
-<figure class="t ph2"><img src="me/desk.jpg" alt="Saswata editing at a two-monitor desk" width="1200" height="800" loading="lazy"><figcaption>At my desk, mid-edit</figcaption></figure>
+<div class="t cred" id="credits"><h3>I edit. I don't claim the videos as mine.</h3><p>The editing, and some of the cinematography, was done by me in collaboration with my clients and the companies I work with. The videos belong to them.</p></div>
 <div class="t edu"><h3>Trained in animation</h3><p>BFA in Animation at Amity University Kolkata, covering 2D animation, 3D modelling, film and design.</p></div></div>
 <h2 class="xh">Where I've worked.</h2>
 <div class="yr" aria-hidden="true"><ol class="rule"><li>Jan 2025</li><li>Jul 2025</li><li>Jan 2026</li><li>Jul 2026</li></ol>
@@ -306,7 +357,7 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <section class="cl" id="clients"><div class="w"><h2>Clients I've edited for.</h2>
 <p class="lead">Food, fashion, travel, education, finance and tech.</p>
 <ul class="lg" id="lg"></ul>
-<p class="also">Also Boldfit, Averra, Narra, Bhitoi, LifeZen, TrulyMadly, Baidyanath, ORTHO+REST, Attaro, DeviceKart, Silverline 925, Pindhan, StoryBizz and Barry John Acting Studio.</p></div></section>
+<p class="also">Also Boldfit, Averra, Narra, Bhitoi, LifeZen, Baidyanath, ORTHO+REST, Attaro, DeviceKart, Silverline 925 and Pindhan.</p></div></section>
 
 <section class="sw" id="software"><div class="w"><h2>The tools behind it.</h2>
 <ul class="apps"><li><div class="ic" aria-hidden="true">Pr</div><h3>Premiere Pro</h3><p>Cutting, pacing and finishing</p></li><li><div class="ic" aria-hidden="true">Ae</div><h3>After Effects</h3><p>Motion graphics, tracking and cut-outs</p></li><li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.621 0 5.977.004c-1.37 0-2.756.345-3.762 1.11a4.925 4.925 0 0 0-1.61 2.003C.233 3.93 0 5.02 0 5.951l.012 12.2c.002 1.604.479 3.057 1.461 4.112.984 1.056 2.462 1.683 4.331 1.691L16.856 24c1.26.005 3.095-.036 4.303-.714 1.075-.605 2.025-1.556 2.497-2.984.278-.84.345-2.084.344-3.147l-.021-11.13c-.002-.888-.15-2.023-.547-2.934-.425-.976-1.181-1.815-2.322-2.425C20.353.26 19.123 0 17.622 0zm0 .93c1.378 0 2.538.295 3.04.565.977.523 1.544 1.166 1.889 1.96.315.721.47 1.793.473 2.572l.018 11.13c.002 1.013-.097 2.257-.298 2.86-.396 1.202-1.146 1.946-2.063 2.462-.814.457-2.612.593-3.82.588l-11.05-.044c-1.657-.007-2.832-.534-3.626-1.386-.792-.851-1.212-2.06-1.212-3.485L.999 5.95c0-.829.196-1.827.474-2.437.345-.757.75-1.207 1.365-1.674C3.585 1.27 4.868.97 6.08.97zm-5.66 3.423c-1.976.089-3.204 1.658-3.214 3.29.019 1.443 1.635 3.481 2.884 4.53.12.099.154.109.33.18.062.025.198-.047.327-.135.36-.245.993-.947 1.648-1.738a7.67 7.67 0 0 0 1.031-1.683c.409-.89.261-1.599.235-1.888a3.983 3.983 0 0 0-.99-1.692 3.36 3.36 0 0 0-2.251-.864zm4.172 7.922a10.185 10.185 0 0 0-3.244.61c-.15.058-.26.1-.374.17-.057.036-.11.135-.105.292.017.433.29 1.278.624 2.27.384 1.135 1.066 2.27 1.844 2.74a3.23 3.23 0 0 0 2.53.342c.832-.243 1.595-.868 1.962-1.546.986-1.818.19-3.548-1.121-4.417-.447-.296-1.133-.445-1.89-.46-.074 0-.15-.002-.226-.001zm-8.432.038a6.201 6.201 0 0 0-.752.047c-.596.078-.932.273-1.29.51a3.177 3.177 0 0 0-1.365 1.979c-.075.552-.086 1.053.033 1.507.433 1.389 1.326 2.222 2.847 2.452.636.028 1.37-.063 1.99-.45 1.269-.782 2.08-3.17 2.412-4.742.053-.176.035-.357-.013-.42-.005-.067-.044-.113-.19-.183-.398-.192-1.32-.417-2.375-.6a7.68 7.68 0 0 0-1.297-.1z"/></svg></div><h3>DaVinci Resolve</h3><p>Colour grading</p></li><li><div class="ic" aria-hidden="true">Au</div><h3>Audition</h3><p>Voice clean-up and sound mix</p></li><li><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"/></svg></div><h3>Blender</h3><p>3D models and animation</p></li><li><div class="ic" aria-hidden="true">An</div><h3>Adobe Animate</h3><p>2D animation</p></li></ul></div>
@@ -319,11 +370,10 @@ footer{padding-top:clamp(130px,15vw,240px)}.fh{gap:40px}.fh h2{margin-bottom:cla
 <form class="msg" id="msg"><label>Your name<input name="n" autocomplete="name" maxlength="80"></label>
 <label>What do you need?<select name="k"><option>Reel or UGC ad</option><option>AI ad</option><option>Fashion film or lookbook</option><option>Motion graphics or 2D/3D animation</option><option>Podcast or long video</option><option>Real estate video</option><option>Shoot and edit</option><option>A full-time or contract role</option><option>Something else</option></select></label>
 <label class="f">Tell me about it<textarea name="t" rows="3" maxlength="1200" placeholder="Length, deadline, links to footage or references"></textarea></label>
-<div class="btns f"><button class="btn s" type="submit">Send on WhatsApp</button><button class="btn o" type="button" id="bym">Send by email</button></div><p class="f">This opens WhatsApp or your email app with the message ready to send.</p></form></div>
-<img class="fme" src="me/polo.webp" alt="Saswata sitting on a sofa" loading="lazy"></div>
+<div class="btns f"><button class="btn s" type="submit">Send on WhatsApp</button><button class="btn o" type="button" id="bym">Send by email</button></div><p class="f">This opens WhatsApp or your email app with the message ready to send.</p></form></div></div>
 <ul class="ct"><li>WhatsApp or call<a href="https://wa.me/919330308559">+91 93303 08559</a><button class="cp" data-c="+919330308559">Copy number</button></li>
 <li>Email<a href="mailto:saswataofficials@gmail.com">saswataofficials@gmail.com</a><button class="cp" data-c="saswataofficials@gmail.com">Copy email</button></li>
-<li>Instagram<a href="https://www.instagram.com/the.sasyc.frame/">@the.sasyc.frame</a><a href="https://www.instagram.com/editsbysaswata">@editsbysaswata</a></li><li>LinkedIn<a class="" href="https://www.linkedin.com/in/saswata-chakraborty-107853341" target="_blank" rel="me noopener">Saswata Chakraborty</a></li></ul>
+<li>Instagram<a href="https://www.instagram.com/saswatacreatives" target="_blank" rel="me noopener">@saswatacreatives</a></li><li>LinkedIn<a class="" href="https://www.linkedin.com/in/saswata-chakraborty-107853341" target="_blank" rel="me noopener">Saswata Chakraborty</a></li></ul>
 <p>Kolkata, West Bengal, India. © 2026 Saswata Chakraborty</p></div></footer>
 
 <dialog id="dlg" aria-label="Video player"><canvas id="damb" aria-hidden="true"></canvas><div class="vw"><video id="vid" controls playsinline></video></div>
@@ -372,7 +422,7 @@ const S=[
  ['monstera','Monstera, Basic 2027','Calendar launch reel driven by motion type',39],
  ['podtrailer','Podcast trailer','Three voices, one minute, a running countdown',66,1],
  ['intro','Business podcast intro','Cold open with type and images behind the host',73,1]]]];
-const LOGOS=[['fuel', 'Fuel', ''], ['shri-sam', 'Shri &amp; Sam', ''], ['delta-home', 'Delta Home', ''], ['krispino', 'Krispino', ''], ['vanyam', 'Vanyam', ''], ['yoso', 'YOSO', ''], ['qjvvn', 'QJVVN Herbaceuticals', ''], ['havelock', 'Havelock Island Beach Resort', '#17405c'], ['wiselife', 'Wiselife', ''], ['personalify', 'Personalify', ''], ['scaler', 'Scaler School of Technology', ''], ['california-almonds', 'California Almonds', '#f8f3eb'], ['gsoc', 'Google Summer of Code', ''], ['savvy-hrms', 'Savvy HRMS', ''], ['zocivoci', 'Zocivoci', '#eeeeee'], ['enterslice', 'Enterslice', '#0d1830'], ['nveda', 'Nveda', ''], ['flaviour', 'Flaviour', '#f6f1e6'], ['ethelite', 'EthElite', '#17122b'], ['blue-tea', 'Blue Tea', ''], ['eternix', 'Eternix', '#12262c'], ['cut-my-loan', 'Cut My Loan', ''], ['admission-junction', 'Admission Junction', '#1e2447'], ['medstown', 'Medstown', '#024c4d'], ['bryan-candy', 'Bryan &amp; Candy', '#2b2b2d'], ['vujis', 'Vujis', '#000000']];
+const LOGOS=[['trulymadly', 'TrulyMadly', ''], ['storyb', 'StoryB', '#111113'], ['bjas', 'Barry John Acting Studio', ''], ['fuel', 'Fuel', ''], ['shri-sam', 'Shri &amp; Sam', ''], ['delta-home', 'Delta Home', ''], ['krispino', 'Krispino', ''], ['vanyam', 'Vanyam', ''], ['yoso', 'YOSO', ''], ['qjvvn', 'QJVVN Herbaceuticals', ''], ['havelock', 'Havelock Island Beach Resort', '#17405c'], ['wiselife', 'Wiselife', ''], ['personalify', 'Personalify', ''], ['scaler', 'Scaler School of Technology', ''], ['california-almonds', 'California Almonds', '#f8f3eb'], ['gsoc', 'Google Summer of Code', ''], ['savvy-hrms', 'Savvy HRMS', ''], ['zocivoci', 'Zocivoci', '#eeeeee'], ['enterslice', 'Enterslice', '#0d1830'], ['nveda', 'Nveda', ''], ['flaviour', 'Flaviour', '#f6f1e6'], ['ethelite', 'EthElite', '#17122b'], ['blue-tea', 'Blue Tea', ''], ['eternix', 'Eternix', '#12262c'], ['cut-my-loan', 'Cut My Loan', ''], ['admission-junction', 'Admission Junction', '#1e2447'], ['medstown', 'Medstown', '#024c4d'], ['bryan-candy', 'Bryan &amp; Candy', '#2b2b2d'], ['vujis', 'Vujis', '#000000']];
 const $=i=>document.getElementById(i),Q=(s,r=document)=>r.querySelector(s),QA=(s,r=document)=>[...r.querySelectorAll(s)];
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,hover=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const fm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0'),cl=(x,a,b)=>Math.max(a,Math.min(b,x)),mix=(a,b,t)=>a+(b-a)*t;
@@ -478,9 +528,10 @@ ticks.push(()=>{P.sx=to(P.sx,P.x,.12);P.sy=to(P.sy,P.y,.12);P.vy=to(P.vy,(scroll
 /* ---------- take an edit apart ---------- */
 {const sec=Q('.apart'),pin=Q('.pin'),cv=$('layers'),box=$('lanes'),sl=$('spread');seen.observe(pin);
  // [name, colour, clips in seconds] taken from the real project timeline; index = layer in layers.mp4
- const T=[['Footage','#f3b6a5',[[0,4.6]]],['Title','#fff3e6',[[.05,1.45],[1.45,4.58]]],['Cut-out','#f0708a',[[0,4.6]]],['Pop-ups','#f5cf7a',[[.15,1.45],[1.5,2.25],[2.5,4.6]]],['Captions','#d3b8f0',[[.1,1.25],[1.3,2.3],[2.4,3.6],[3.7,4.6]]],['Sound','#c9dca6',[[0,4.6]]]];
+ const T=[['Footage','#4b9be0',[[0,4.6]],['A-roll']],['Title','#e3a03c',[[.05,1.45],[1.45,4.58]],['HAIR FALL?','DRY SKIN?']],['Cut-out','#dd6590',[[0,4.6]],['Subject matte']],['Pop-ups','#9d7be8',[[.15,1.45],[1.5,2.25],[2.5,4.6]],['Hair','Skin','Product cards']],['Captions','#6f86ee',[[.1,1.25],[1.3,2.3],[2.4,3.6],[3.7,4.6]],['hair fall','dry skin','main bhi shampoo','badal rahi thi']],['Sound','#3fb88a',[[0,4.6]],['Voice']]];
  const on=T.map(()=>1),amt=T.map(()=>1);
- box.innerHTML=[4,3,2,1,0,5].map(i=>`<button class="tr" data-i="${i}" aria-pressed="true" style="--c:${T[i][1]}"><span>${T[i][0]}</span><span class="lane">${T[i][2].map(([a,b])=>`<u style="left:${a/4.6*100}%;width:${(b-a)/4.6*100-.8}%"></u>`).join('')}</span></button>`).join('')+'<div class="ph0"><i></i></div>';
+ const sv=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,EYE=sv('M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),SPK=sv('M4 9.5v5h3.5l4.5 4v-13l-4.5 4zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11'),WAVE='<svg class="wv" viewBox="0 0 276 40" preserveAspectRatio="none" aria-hidden="true"><path d="M1.5 19.3V20.7M4.5 19.1V20.9M7.5 12.6V27.4M10.5 3.6V36.4M13.5 4.1V35.9M16.5 5.6V34.4M19.5 14.4V25.6M22.5 16.9V23.1M25.5 4.7V35.3M28.5 6.2V33.8M31.5 5.3V34.7M34.5 10.4V29.6M37.5 12.7V27.3M40.5 17.8V22.2M43.5 18.8V21.2M46.5 19.3V20.7M49.5 19.3V20.7M52.5 19.3V20.7M55.5 19.3V20.7M58.5 16.8V23.2M61.5 5.0V35.0M64.5 2.9V37.1M67.5 10.2V29.8M70.5 12.1V27.9M73.5 14.4V25.6M76.5 9.0V31.0M79.5 4.6V35.4M82.5 2.4V37.6M85.5 3.6V36.4M88.5 8.1V31.9M91.5 16.1V23.9M94.5 18.1V21.9M97.5 13.7V26.3M100.5 11.6V28.4M103.5 16.6V23.4M106.5 17.0V23.0M109.5 18.5V21.5M112.5 18.7V21.3M115.5 19.1V20.9M118.5 19.3V20.7M121.5 19.3V20.7M124.5 19.2V20.8M127.5 19.3V20.7M130.5 19.3V20.7M133.5 7.7V32.3M136.5 2.7V37.3M139.5 5.4V34.6M142.5 10.5V29.5M145.5 6.2V33.8M148.5 8.6V31.4M151.5 7.6V32.4M154.5 7.5V32.5M157.5 5.6V34.4M160.5 4.0V36.0M163.5 6.7V33.3M166.5 12.7V27.3M169.5 18.1V21.9M172.5 7.9V32.1M175.5 7.0V33.0M178.5 7.7V32.3M181.5 8.7V31.3M184.5 7.1V32.9M187.5 7.4V32.6M190.5 5.0V35.0M193.5 7.3V32.7M196.5 13.4V26.6M199.5 13.4V26.6M202.5 11.5V28.5M205.5 8.5V31.5M208.5 8.9V31.1M211.5 7.5V32.5M214.5 13.5V26.5M217.5 11.2V28.8M220.5 9.6V30.4M223.5 11.4V28.6M226.5 13.2V26.8M229.5 8.6V31.4M232.5 9.0V31.0M235.5 5.2V34.8M238.5 7.2V32.8M241.5 12.4V27.6M244.5 7.6V32.4M247.5 8.6V31.4M250.5 13.3V26.7M253.5 7.6V32.4M256.5 9.6V30.4M259.5 12.3V27.7M262.5 13.7V26.3M265.5 18.2V21.8M268.5 18.1V21.9M271.5 16.9V23.1M274.5 17.6V22.4"/></svg>';
+ box.innerHTML='<div class="rl" id="rl" role="slider" tabindex="0" aria-label="Playhead" aria-valuemin="0" aria-valuemax="4.6" aria-valuenow="0"><span class="rh">Layers</span><span class="rt">'+[0,1,2,3,4].map(n=>`<em style="left:${n/4.6*100}%">0${n}:00</em>`).join('')+'</span></div>'+[4,3,2,1,0,5].map((i,n)=>`<button class="tr t${i}" data-i="${i}" aria-pressed="true" aria-label="${T[i][0]} layer" style="--c:${T[i][1]}"><span class="hd"><small>${n<5?'V'+(5-n):'A1'}</small>${T[i][0]}${n<5?EYE:SPK}</span><span class="lane">${T[i][2].map(([a,b],k)=>`<u style="left:${a/4.6*100}%;width:${(b-a)/4.6*100-.5}%">${i===5?WAVE:''}<b>${T[i][3][k]}</b>${i===1||i===3?'<s></s><s></s>':''}</u>`).join('')}</span></button>`).join('')+'<div class="ph0"><i></i></div>';
  box.onclick=e=>{const b=e.target.closest('.tr');if(!b)return;const i=+b.dataset.i;on[i]^=1;b.setAttribute('aria-pressed',!!on[i])};
  const head=Q('.ph0 i',box);
  const VS=`in vec2 q;uniform float uZ,uAsp,uRx,uRy,uK,uFl,uT,uE;uniform vec2 uS;out vec2 vU;
@@ -495,21 +546,30 @@ ticks.push(()=>{P.sx=to(P.sx,P.x,.12);P.sy=to(P.sy,P.y,.12);P.vy=to(P.vy,(scroll
   float ga=glass*sh*(1.-a);c+=uTint*ga*.9;a+=ga;c=mix(c,mix(uTint,vec3(1.),.35),edge*.85);a=max(a,edge*.85);o=vec4(c,a)*m*uA;}`;
  let G;try{G=gl2(cv,VS,FS)}catch(e){console.warn(e)}
  const tint=T.map(t=>[1,3,5].map(i=>parseInt(t[1].slice(i,i+2),16)/255));
- if(!G)noGL();else{const F=film('layers',G,noGL);let e=.7,drag=null,ry=.62,rx=.16,dy=0,dx=0,manual=null,ltop=0;
+ if(!G)noGL();else{const F=film('layers',G,noGL);let e=.7,drag=null,ry=.62,rx=.16,dy=0,dx=0,manual=null,ltop=0,hold=still,tcs='';
   sl.oninput=()=>manual=sl.value/100;
+  // the timeline is a real transport: scrub the ruler, play or pause
+  const tp=$('tp'),rl=$('rl'),rt=Q('.rt',rl),PS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13M16 5.5v13"/></svg>',PG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
+  const setHold=h=>{hold=h;tp.innerHTML=h?PG:PS;tp.setAttribute('aria-label',h?'Play the timeline':'Pause the timeline')};setHold(still);
+  const seek=s=>{if(!F.v.src)return;setHold(true);F.v.pause();F.v.currentTime=cl(s,0,4.56);rl.setAttribute('aria-valuenow',F.v.currentTime.toFixed(2))};
+  F.v.addEventListener('seeked',()=>{if(hold)try{G.put(F.v)}catch{}});
+  tp.onclick=()=>{setHold(!hold);if(hold)F.v.pause();else F.v.play().catch(()=>{})};
+  let sc=false;const at=v=>{const r=rt.getBoundingClientRect();seek((v.clientX-r.left)/r.width*4.6)};
+  rl.onpointerdown=v=>{sc=true;rl.setPointerCapture(v.pointerId);at(v)};rl.onpointermove=v=>{if(sc)at(v)};rl.onpointerup=rl.onpointercancel=()=>sc=false;
+  rl.onkeydown=v=>{const d={ArrowRight:1,ArrowLeft:-1}[v.key];if(d){v.preventDefault();seek(F.v.currentTime+d*(v.shiftKey?10:1)/30)}};
   cv.onpointerdown=v=>{drag=[v.clientX,v.clientY,dy,dx];cv.setPointerCapture(v.pointerId)};
   cv.onpointermove=v=>{if(drag){dy=cl(drag[2]+(v.clientX-drag[0])*.006,-1.5,.65);dx=cl(drag[3]+(v.clientY-drag[1])*.004,-.5,.6)}};
   cv.onpointerup=cv.onpointercancel=()=>drag=null;
-  ticks.push((dt,now)=>{const run=onScreen.get(pin);F.step(run&&!document.hidden);if(!run||!F.ok)return;
+  ticks.push((dt,now)=>{const run=onScreen.get(pin);F.step(run&&!document.hidden&&!hold);if(!run||!F.ok)return;
    const r=sec.getBoundingClientRect(),room=r.height-innerHeight,p=room>50?cl(-r.top/room,0,1):.6;
    if(Math.abs(r.top-ltop)>2){manual=null;ltop=r.top;if(!drag){dy=to(dy,0,.08);dx=to(dx,0,.08)}}                       // scrolling takes the slider back
    const auto=still?.8:cl(.25+p*1.3,0,1)*(1-cl((p-.86)/.14,0,1));const goal=manual??auto;e=to(e,goal,.1);if(manual===null&&document.activeElement!==sl||manual===null)sl.value=Math.round(e*100);
    const t=still?0:now/1000,asp=G.size(),tall=innerWidth<=900,w=pin.clientWidth;
    ry=to(ry,(.12+.62*e)+dy+(hover?(P.sx/innerWidth-.5)*.18:Math.sin(t*.4)*.06),.12);rx=to(rx,.05+.13*e+dx+(hover?(P.sy/innerHeight-.5)*.1:0),.12);
-   const k=tall?mix(.42,.29,e)*Math.min(1,asp/.46):mix(.8,.62,e)*Math.min(1,asp/1.45);
-   G.u('uAsp',asp);G.u('uRx',rx);G.u('uRy',-ry);G.u('uK',k);G.u('uE',cl(e*1.6,0,1));G.u('uT',t);G.u('uS',tall?.1*e:-Math.min(.36,520/w*.92),tall?.42:-.02);
+   const k=tall?mix(.42,.29,e)*Math.min(1,asp/.46):mix(.74,.5,e)*Math.min(1,asp/1.45);
+   G.u('uAsp',asp);G.u('uRx',rx);G.u('uRy',-ry);G.u('uK',k);G.u('uE',cl(e*1.6,0,1));G.u('uT',t);G.u('uS',tall?.1*e:-Math.min(.42,640/w*.92),tall?.42:-.02);
    const sp=.62*e;for(let i=0;i<6;i++){amt[i]=to(amt[i],on[i],.16);if(amt[i]<.01)continue;G.u('uL',i);G.u('uZ',(i-2.3)*sp+(1-amt[i])*.35);G.u('uA',amt[i]);G.u('uTint',...tint[i]);G.g.drawArrays(G.g.TRIANGLES,0,G.n)}
-   head.style.left=(F.v.currentTime/4.6*100||0)+'%'})}}
+   {const c=F.v.currentTime||0,f=Math.floor(c*30+.01),s=`00:00:${String(Math.floor(f/30)).padStart(2,'0')}:${String(f%30).padStart(2,'0')}`;head.style.left=c/4.6*100+'%';if(s!==tcs)$('tc').textContent=tcs=s}})}}
 
 /* ---------- the work ---------- */
 const dock=$('dock'),deck=$('deck'),blob=$('blob'),dlg=$('dlg'),vid=$('vid'),work=$('work');seen.observe(work);
@@ -625,7 +685,66 @@ if(!still){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersect
 
 /* ---------- the magnifying glass follows the cursor over the whole site ---------- */
 if(hover){const g=$('loupe');document.body.append(g);lens(g,{bezel:22,power:58,mag:.72});let x=innerWidth/2,y=innerHeight/2,gx=x,gy=y;
- const field='input,textarea,select,[type=range]',see=e=>{gx=e.clientX;gy=e.clientY;if(!g.classList.contains('on')){x=gx;y=gy}g.classList.toggle('on',e.pointerType!=='touch'&&!(e.target.closest&&e.target.closest(field)))};
+ const field='input,textarea,select,[type=range],.as',see=e=>{gx=e.clientX;gy=e.clientY;if(!g.classList.contains('on')){x=gx;y=gy}g.classList.toggle('on',e.pointerType!=='touch'&&!(e.target.closest&&e.target.closest(field)))};
  addEventListener('pointermove',see,{passive:true});document.documentElement.addEventListener('pointerleave',()=>g.classList.remove('on'));
  ticks.push(()=>{x=still?gx:to(x,gx,.34);y=still?gy:to(y,gy,.34);g.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`})}
+
+/* ---------- assistant: answers from what this website says; anything else goes to Saswata on WhatsApp ---------- */
+{const num=Q('a[href*="wa.me/"]').href.match(/wa\.me\/(\d+)/)[1],mail=Q('a[href^="mailto:"]').href.slice(7),wa=t=>`https://wa.me/${num}?text=${encodeURIComponent(t)}`;
+ const ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,CAM='M3.5 7.5h11v9h-11zM14.5 11l6-3.2v8.4l-6-3.2z',CHAT='M4 5.5h16v11h-8.5L7 20v-3.5H4z',XX='M6 6l12 12M18 6L6 18',UP='M12 19V5.5M6 11l6-6 6 6';
+ const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h)e.innerHTML=h;return e};
+ const box=el('div','as');box.innerHTML=`<div class="ask" id="asp" hidden><button class="ay">Need any help?<small>Ask me about edits, software or how to start.</small></button><button class="ax" aria-label="Hide this message">${ic(XX)}</button></div>
+ <section class="aw" id="asw" role="dialog" aria-label="Assistant" hidden><header><span class="av" aria-hidden="true">${ic(CHAT)}</span><div><h3>Assistant</h3><p>Automatic answers from this website</p></div><button class="ax" aria-label="Close the assistant">${ic(XX)}</button></header>
+ <div class="al" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>
+ <button class="ac">${ic(CAM)}<span>1-to-1 video call on WhatsApp</span></button>
+ <form class="af"><input name="q" aria-label="Type your question" placeholder="Type your question" maxlength="300" autocomplete="off"><button aria-label="Send">${ic(UP)}</button></form></section>
+ <button class="ab" id="asb" aria-expanded="false" aria-controls="asw">${ic(CHAT)}<span>Need help?</span></button>`;document.body.append(box);
+ const win=$('asw'),pop=$('asp'),fab=$('asb'),log=Q('.al',box),form=Q('.af',box),inp=form.elements.q;let began=false;
+ const down=()=>log.scrollTop=log.scrollHeight;
+ const sector=k=>()=>{const i=S.findIndex(s=>s[0]===k);if(i<0)return;show(i);if(innerWidth<900)toggle(false);work.scrollIntoView({behavior:still?'auto':'smooth'})};
+ const jump=q=>()=>{if(innerWidth<900)toggle(false);Q(q).scrollIntoView({behavior:still?'auto':'smooth'})};
+ const add=(t,me)=>{const m=el('div',me?'am me':'am');m.textContent=t;log.append(m);down();return m};
+ const acts=L=>{if(!L||!L.length)return;const r=el('div','ar');L.forEach(([t,a])=>{const b=el(typeof a==='string'&&a.includes(':')?'a':'button');b.textContent=t;if(b.tagName==='A'){b.href=a;if(!a.startsWith('mailto')){b.target='_blank';b.rel='noopener'}}else b.onclick=typeof a==='function'?a:()=>ask(a);r.append(b)});log.append(r);down()};
+ const call=()=>{add('You can have a 1-to-1 video call with Saswata on WhatsApp. Choose a time that suits you, and I will write the message for you.');
+  const f=el('form','av2');f.innerHTML='<label>Day and time (optional)<input type="datetime-local"></label><button>Ask for a video call</button>';
+  f.onsubmit=e=>{e.preventDefault();const v=Q('input',f).value,w=v&&new Date(v).toLocaleString('en-IN',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}),z=Intl.DateTimeFormat().resolvedOptions().timeZone;
+   open(wa(`Hi Saswata, I'd like a 1-to-1 WhatsApp video call about a project.${v?` Does ${w} (${z} time) work for you?`:' When are you free?'}`),'_blank','noopener')};
+  log.append(f);add('Press send in WhatsApp. To call straight away instead, tap the video camera at the top of the chat.')};
+ const n=S.reduce((a,s)=>a+s[4].length,0),names=S.map(s=>s[1]).join(', ');
+ const direct=q=>['Ask Saswata on WhatsApp',wa(`Hi Saswata, I have a question from your website: ${q}`)];
+ const KB=[
+  [/video ?call|\bcall\b|meeting|zoom|1 ?(to|-|:|on) ?1|one.(to|on).one|\btalk\b|baat/,()=>{call()}],
+  [/real person|human|robot|\bbot\b|are you (real|ai)|who are you/,q=>['I am an automatic assistant, not a person. I answer from what this website says. For anything else, Saswata replies on WhatsApp.',[direct(q)]]],
+  [/price|pricing|cost|\brates?\b|charge|budget|quote|\bfees?\b|kitna|paisa|how much/,()=>['Prices are not listed here, because they depend on the length, the footage and how much motion work you need. Send Saswata those details for a quote.',[['Ask for a quote',wa('Hi Saswata, I would like a quote. Type of video: \nLength: \nDeadline: \nFootage ready (yes/no): ')],['Use the form',jump('#contact')]]]],
+  [/how long|turnaround|deadline|deliver|\bdays?\b|urgent|\bfast\b|\bkab\b|revision|changes/,q=>['Delivery time and revisions are agreed for each project. Tell Saswata your deadline and what footage you have.',[direct(q)]]],
+  [/credit|copyright|rights|\bown(er|s)?\b/,()=>["The editing, and some of the cinematography, was done by Saswata in collaboration with clients and companies. Saswata doesn't claim the videos; they belong to those clients and companies.",[['Read the note',jump('#credits')]]]],
+  [/\bai\b|generat/,()=>['Yes. The AI edits mix generated product shots, macro inserts and scenes with real footage.',[['Watch AI edits',sector('ai')]]]],
+  [/fashion|lookbook|cloth|jewel|shoe|footwear|product/,()=>['Yes. There are lookbooks, footwear, jewellery and product films to watch here.',[['Watch fashion and product',sector('fashion')]]]],
+  [/\bugc\b|\breels?\b|\bads?\b|skin ?care|beauty|instagram video/,()=>['Yes. Creator-led ads and reels for skincare, wellness, footwear and dating are on this page.',[['Watch UGC ads',sector('ugc')]]]],
+  [/podcast|motion|animation|\b[23]d\b|youtube|long video/,()=>['Yes. Motion graphics, podcast openers and longer videos, with 2D and 3D animation in Adobe Animate and Blender.',[['Watch film and motion',sector('film')]]]],
+  [/school|college|education|admission|campus/,()=>['Yes. Admissions ads, student stories and event coverage.',[['Watch education edits',sector('education')]]]],
+  [/\btech\b|startup|saas|event|explainer|launch/,()=>['Yes. Launches, events and explainers with screen graphics and fast captions.',[['Watch tech edits',sector('tech')]]]],
+  [/software|premiere|after ?effects|davinci|resolve|blender|audition|\btools?\b/,()=>['Premiere Pro, After Effects, DaVinci Resolve, Audition, Blender and Adobe Animate.',[['See the software',jump('#software')]]]],
+  [/client|brands?|worked (with|for)|compan/,()=>[`There are ${LOGOS.length} client logos on this page, including ${LOGOS.slice(0,3).map(l=>l[1]).join(', ')}.`,[['See the clients',jump('#clients')]]]],
+  [/shoot|camera|cinemato|filming/,q=>['Saswata films some projects as well as editing them. Share the place, date and idea to check.',[direct(q)]]],
+  [/\bhire|\bjobs?\b|full.?time|\brole\b|contract|freelanc|availab/,()=>['Saswata works full time as a Creative Motion Designer at Wavelength Communications and takes freelance projects alongside it. Send the details of your project or role.',[['Message on WhatsApp',wa('Hi Saswata, I have a project or role to discuss: ')],['See work history',jump('#profile')]]]],
+  [/experience|since when|years|background|study|studied|degree|about (you|saswata|him|her)|who is/,()=>['Saswata started editing in 2022, trained with a BFA in Animation at Amity University Kolkata, and works full time in motion design in Kolkata.',[['See the profile',jump('#profile')]]]],
+  [/\bwhere\b|location|\bcity\b|kolkata|remote|\bbased\b|dubai|australia|abroad/,()=>['Saswata is based in Kolkata, India, and has also edited for clients in Dubai and Australia.',[['Contact',jump('#contact')]]]],
+  [/start|\bsend\b|footage|brief|process|how (do|does|can)|work with|order|book/,()=>['Send your footage, or just the idea. Say what the video is for, how long it should be and your deadline.',[['Start on WhatsApp',wa('Hi Saswata, I want to start a project. The video is for: \nLength: \nDeadline: ')],['Use the form',jump('#contact')]]]],
+  [/contact|e-?mail|phone|number|whats ?app|insta|linked ?in|reach/,()=>['WhatsApp is the quickest way. Email and Instagram work too.',[['WhatsApp',wa('Hi Saswata, ')],['Email','mailto:'+mail],['Instagram','https://www.instagram.com/saswatacreatives']]]],
+  [/^what\b.*\b(edit|do|offer|make|services?)\b/,()=>[`There are ${n} edits to watch here, in ${S.length} sectors: ${names}.`,[['Watch the work',jump('#work')]]]],
+  [/(can|could|do|does|will) (you|he|she|they|saswata)|wedding|birthday|film|movie|documentary|music video|real estate|property/,q=>['Saswata edits many kinds of videos, but this website does not say if that is one of them. Press the button and your question is written for you.',[direct(q),['Watch the work',jump('#work')]]]],
+  [/video|\bwork\b|portfolio|sample|example|\bedits?\b|show me/,()=>[`There are ${n} edits to watch here, in ${S.length} sectors: ${names}.`,[['Watch the work',jump('#work')]]]],
+  [/thank|great|nice|\bok(ay)?\b|shukriya|dhanyavad/,()=>['You are welcome. Ask me anything else, or message Saswata directly.']],
+  [/^(hi+|hello|hey|namaste|hii+)\b/,()=>['Hello! What would you like to know?',START]]];
+ const START=[['What can you edit?','What work can I see?'],['How much does it cost?','How much does it cost?'],['How do I start?','How do I start?']];
+ function ask(q){add(q,true);setTimeout(()=>{const t=q.toLowerCase(),h=KB.find(k=>k[0].test(t));if(!h){add("I don't have the answer to that. Saswata can answer it directly. Press the button and your question is written for you.");return acts([direct(q)])}
+  const r=h[1](q);if(r){add(r[0]);acts(r[1])}},still?0:380)}
+ function toggle(o){win.hidden=!o;fab.setAttribute('aria-expanded',o);fab.classList.toggle('open',o);pop.hidden=true;try{sessionStorage.setItem('as','1')}catch{}
+  if(o){if(!began){began=true;add('Hi! Do you need any help? Type your question below, or choose one of these.');acts(START)}if(hover)inp.focus()}else fab.focus({preventScroll:true})}
+ fab.onclick=()=>toggle(win.hidden);Q('header .ax',box).onclick=()=>toggle(false);Q('.ay',box).onclick=()=>toggle(true);Q('.ask .ax',box).onclick=()=>{pop.hidden=true;try{sessionStorage.setItem('as','1')}catch{}};
+ Q('.ac',box).onclick=call;form.onsubmit=e=>{e.preventDefault();const q=inp.value.trim();if(q){inp.value='';ask(q)}};
+ box.addEventListener('keydown',e=>{if(e.key==='Escape'&&!win.hidden)toggle(false)});
+ let was=null;try{was=sessionStorage.getItem('as')}catch{}if(!was)setTimeout(()=>{if(win.hidden&&!dlg.open)pop.hidden=false},7000);
+ const vb=el('button','cp vc');vb.textContent='Ask for a video call';vb.onclick=()=>{toggle(true);call()};const li=Q('.ct li');li.append(vb)}
 }</script></body></html>
